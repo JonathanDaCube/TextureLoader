@@ -1,0 +1,9 @@
+{
+  "name": "texture-loader",
+  "displayName": "Texture Loader",
+  "author": "JonathanDaCube",
+  "description": "Adds a Textures button above Quit on the start menu with a Minecraft-style .zip texture pack selector.",
+  "version": "1.0",
+  "minGameVersion": "160",
+  "hidden": true
+}
